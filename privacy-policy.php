@@ -9,7 +9,7 @@ require __DIR__ . '/includes/header.php';
 <div class="legal">
 <article>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 11 November 2026</p>
+  <p class="updated">Last updated: 2 December 2026</p>
 
   <p>Mandi 24x7 (“we”, “us”) runs the Mandi 24x7 mobile app and website, a marketplace where buyers compare the daily
   fruit and vegetable rates of vendors in their city, and order for next-day delivery or pickup. This policy explains what personal data we collect, why, and the choices you have. It is written to
@@ -57,13 +57,18 @@ require __DIR__ . '/includes/header.php';
   <p>We never sell your personal data.</p>
 
   <h2>4. How long we keep it</h2>
-  <p>We keep your account data while your account is active. When you delete your account (see
-  <a href="/delete-account">Delete account</a>), we erase your name, mobile number, addresses and map pins, problem-report notes and photos, Help requests, vendor documents,
+  <p>We keep your account data while your account is active. When you delete your account in the app (see
+  <a href="/delete-account">Delete account</a>), it is closed at once and deleted after 90 days, so you can change your
+  mind by logging in again before then. When it is deleted, we erase your name, mobile number, addresses and map pins, problem-report notes and photos, Help requests, vendor documents,
   notification tokens and alerts. Order and older ledger records are kept without your name or number, for up to 8 years, because
   the other party and Indian tax and accounting laws need them. Technical logs are deleted within 90 days.</p>
   <p>With those records we also keep a one-way coded form of the deleted mobile number. It is not the number and cannot be
   turned back into it. We use it for one thing only: if the same number signs up again, missed-delivery marks from the
   last 30 days still count, so deleting an account does not wipe them.</p>
+  <p>To prevent fraud and misuse (for example, deleting an account to claim a new-customer offer again, or to return after
+  being blocked), Mandi 24x7 keeps a separate, restricted record of a deleted account for up to 3 years: name, mobile number,
+  last delivery addresses, and a summary of orders, amounts and missed deliveries. Only our own team can see it, it is used
+  for nothing else, never for marketing, and it is erased after 3 years.</p>
 
   <h2>5. Security</h2>
   <p>Data travels over encrypted connections (HTTPS) and is stored on access-controlled servers with daily backups.
