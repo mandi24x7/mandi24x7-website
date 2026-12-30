@@ -9,7 +9,7 @@ require __DIR__ . '/includes/header.php';
 <div class="legal">
 <article>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 2 December 2026</p>
+  <p class="updated">Last updated: 30 December 2026</p>
 
   <p>Mandi 24x7 (“we”, “us”) runs the Mandi 24x7 mobile app and website, a marketplace where buyers compare the daily
   fruit and vegetable rates of vendors in their city, and order for next-day delivery or pickup. This policy explains what personal data we collect, why, and the choices you have. It is written to
@@ -26,6 +26,7 @@ require __DIR__ . '/includes/header.php';
     <tr><td>Delivery address</td><td>Given to the vendor of a home-delivery order so they can deliver it.</td></tr>
     <tr><td>Location</td><td>Only if you choose: the spot you set on the map for a delivery address, or your shop’s location and delivery area. If you tap “Use my location”, your phone’s position is used once to place the pin. We do not track you. A pin on an order is given to that order’s vendor so they can find you.</td></tr>
     <tr><td>Problem reports and Help requests</td><td>What you write when you report a problem with an order, or send a request from Help in the app, and any photo you choose to add. A problem report is seen by that vendor and by us so it can be settled; a Help request and our replies are seen only by you and us.</td></tr>
+    <tr><td>App activity</td><td>What you do in the app, as the app asks our server for it: when you open the app and for how long, the searches you type or speak, the item and shop pages you open, your cart and checkout steps, and orders you place or cancel. Only our own team sees it. It is never shown to vendors or delivery helpers, never sold and never used for advertising. Kept for 90 days.</td></tr>
     <tr><td>Orders</td><td>Items, quantities, prices, charges and status, so vendors can fulfil orders and both sides have a record.</td></tr>
     <tr><td>Older ledger records</td><td>Amounts and payments a vendor recorded in the khata (ledger), which the app no longer offers. Kept only as described in section 4.</td></tr>
     <tr><td>Vendor shop details</td><td>For vendors only: shop name, owner name, market, address, FSSAI number, GSTIN and UPI ID, used to verify the shop, settle commission and show a payment QR code. Buyers see the shop name and market, and the UPI ID when they pay by UPI.</td></tr>
@@ -44,6 +45,7 @@ require __DIR__ . '/includes/header.php';
     <li>To support you and resolve disputes between buyers and vendors.</li>
     <li>To keep the service safe, prevent fraud and meet our legal obligations.</li>
     <li>To understand usage in aggregate (for example the number of orders per day) and improve the service.</li>
+    <li>To see how the app is used (for example which hours are busy, which searches find nothing and where people stop before ordering), to send alerts at better times, and to help you if you get stuck while ordering.</li>
   </ul>
 
   <h2>3. Who we share it with</h2>
@@ -60,8 +62,8 @@ require __DIR__ . '/includes/header.php';
   <p>We keep your account data while your account is active. When you delete your account in the app (see
   <a href="/delete-account">Delete account</a>), it is closed at once and deleted after 90 days, so you can change your
   mind by logging in again before then. When it is deleted, we erase your name, mobile number, addresses and map pins, problem-report notes and photos, Help requests, vendor documents,
-  notification tokens and alerts. Order and older ledger records are kept without your name or number, for up to 8 years, because
-  the other party and Indian tax and accounting laws need them. Technical logs are deleted within 90 days.</p>
+  notification tokens, alerts and app activity. Order and older ledger records are kept without your name or number, for up to 8 years, because
+  the other party and Indian tax and accounting laws need them. Technical logs and app activity are deleted within 90 days.</p>
   <p>With those records we also keep a one-way coded form of the deleted mobile number. It is not the number and cannot be
   turned back into it. We use it for one thing only: if the same number signs up again, missed-delivery marks from the
   last 30 days still count, so deleting an account does not wipe them.</p>
