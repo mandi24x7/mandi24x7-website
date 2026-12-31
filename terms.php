@@ -81,7 +81,7 @@ require __DIR__ . '/includes/header.php';
   terms are governed by the laws of India, and courts at <?= fill(COURT_CITY, 'Haridwar / Roorkee') ?>, Uttarakhand have jurisdiction.</p>
 
   <h2>10. Contact</h2>
-  <p>Use Help in the app, or email <a href="mailto:mandirke24x7@gmail.com">mandirke24x7@gmail.com</a>.</p>
+  <p>Use Help in the app, or email <a href="mailto:help@mandi24x7.com">help@mandi24x7.com</a>.</p>
 </article>
 </div>
 <?php require __DIR__ . '/includes/footer.php'; ?>

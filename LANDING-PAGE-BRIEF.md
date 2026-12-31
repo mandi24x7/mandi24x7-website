@@ -61,7 +61,7 @@ The app and the Play Store link to them, so never rename them:
 
 **Final call to action**: "Tomorrow's rates are already live" + Play Store badge
 
-**Footer**: logo · © 2026 Mandi 24x7, Roorkee · Privacy · Terms · Delete account · Contact · mandirke24x7@gmail.com
+**Footer**: logo · © 2026 Mandi 24x7, Roorkee · Privacy · Terms · Delete account · Contact · help@mandi24x7.com
 
 ## 4. SEO
 - `<title>`: Mandi 24x7: Roorkee mandi fruit & vegetable rates, order online

@@ -12,7 +12,7 @@ require __DIR__ . '/includes/header.php';
   <p>We’re a small team in Roorkee and happy to help, whether you buy, sell or have a question.</p>
 
   <h2>Email</h2>
-  <p><a href="mailto:mandirke24x7@gmail.com">mandirke24x7@gmail.com</a>. We reply within 1 working day.</p>
+  <p><a href="mailto:help@mandi24x7.com">help@mandi24x7.com</a>. We reply within 1 working day.</p>
 
 <?php if (SUPPORT_PHONE !== ''): ?>
   <h2>Phone / WhatsApp</h2>
@@ -24,7 +24,7 @@ require __DIR__ . '/includes/header.php';
   shop, usually within a day.</p>
 
   <h2>Complaints and grievances</h2>
-  <p>Grievance Officer: <?= fill(GRIEVANCE_OFFICER, 'name') ?>, <a href="mailto:mandirke24x7@gmail.com">mandirke24x7@gmail.com</a>.
+  <p>Grievance Officer: <?= fill(GRIEVANCE_OFFICER, 'name') ?>, <a href="mailto:help@mandi24x7.com">help@mandi24x7.com</a>.
   We acknowledge complaints within 24 hours and resolve them within 15 days.</p>
 
   <h2>Address</h2>

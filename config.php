@@ -10,7 +10,7 @@ const APP_STORE_URL  = 'https://apps.apple.com/in/app/mandi-24x7/id6831307144';
 // ---- Site -----------------------------------------------------------------
 const SITE_URL      = 'https://mandi24x7.com';   // no trailing slash
 const SITE_NAME     = 'Mandi 24x7';
-const SUPPORT_EMAIL = 'mandirke24x7@gmail.com';
+const SUPPORT_EMAIL = 'help@mandi24x7.com';
 const CITY          = 'Roorkee';
 const STATE         = 'Uttarakhand';
 

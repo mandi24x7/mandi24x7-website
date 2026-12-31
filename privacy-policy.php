@@ -89,7 +89,7 @@ require __DIR__ . '/includes/header.php';
 
   <h2>9. Contact and grievance officer</h2>
   <p>Grievance Officer: <?= fill(GRIEVANCE_OFFICER, 'name') ?><br>
-  Email: <a href="mailto:mandirke24x7@gmail.com">mandirke24x7@gmail.com</a><br>
+  Email: <a href="mailto:help@mandi24x7.com">help@mandi24x7.com</a><br>
   Address: <?= fill(BUSINESS_ADDRESS, 'business address') ?></p>
 </article>
 </div>

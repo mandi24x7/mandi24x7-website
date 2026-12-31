@@ -26,7 +26,7 @@ require __DIR__ . '/includes/header.php';
   <p>If you can’t use the app, email us from any address with the subject <strong>“Delete my account”</strong> and the
   mobile number you used. We confirm the number with you and delete the account within 7 days (at most 30), without
   the 90-day wait.</p>
-  <p><a class="btn" href="mailto:mandirke24x7@gmail.com?subject=Delete%20my%20account&amp;body=Please%20delete%20my%20Mandi%2024x7%20account.%20My%20mobile%20number%3A%20">Email a deletion request</a></p>
+  <p><a class="btn" href="mailto:help@mandi24x7.com?subject=Delete%20my%20account&amp;body=Please%20delete%20my%20Mandi%2024x7%20account.%20My%20mobile%20number%3A%20">Email a deletion request</a></p>
 
   <h2>What is deleted at the end</h2>
   <ul>
@@ -51,7 +51,7 @@ require __DIR__ . '/includes/header.php';
     erased after 3 years. Nothing else is kept.
   </div>
 
-  <p>Questions? Write to <a href="mailto:mandirke24x7@gmail.com">mandirke24x7@gmail.com</a>. See also our
+  <p>Questions? Write to <a href="mailto:help@mandi24x7.com">help@mandi24x7.com</a>. See also our
   <a href="/privacy-policy">Privacy Policy</a>.</p>
 </article>
 </div>
